@@ -48,7 +48,7 @@ Perfect for backend, full-stack, or fintech roles.
 | API Documentation         | Swashbuckle (Swagger/OpenAPI)                        |
 | Logging                   | Serilog + Console/Application Insights               |
 
-## ⚡ Hybrid Caching with Microsoft.Extensions.Caching.Hybrid
+## Hybrid Caching with Microsoft.Extensions.Caching.Hybrid
 
 High-performance read operations are optimized using the **official HybridCache** package:
 
